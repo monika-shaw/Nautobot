@@ -1,0 +1,19 @@
+
+query {
+  devices(name: "PUNE-SW-SHELL-01") {
+    name
+    serial
+    status {
+      name
+    }
+    role {
+      name
+    }
+    location {
+      name
+    }
+    device_type {
+      model
+    }
+  }
+}
