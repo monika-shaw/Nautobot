@@ -1,0 +1,77 @@
+
+.lifecycle-dashboard {
+    padding: 25px;
+}
+
+.lifecycle-dashboard h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.stat-card h3 {
+    color: #555;
+    font-size: 15px;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    margin-top: 12px;
+}
+
+.stat-card.warning {
+    border-left: 5px solid orange;
+}
+
+.stat-card.danger {
+    border-left: 5px solid #dc3545;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.lifecycle-dashboard table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.lifecycle-dashboard th,
+.lifecycle-dashboard td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.lifecycle-dashboard th {
+    background: #f1f3f5;
+}
+
+.lifecycle-dashboard tbody tr:hover {
+    background: #f8f9fa;
+}
+
+@media (max-width: 768px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
